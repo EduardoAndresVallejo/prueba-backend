@@ -1,9 +1,9 @@
 import { Sequelize } from 'sequelize'; 
 
-const sequelize = new Sequelize('crud_spa_prueba', 'root', 'Eduardo2021', {
-  host: '127.0.0.1',
+const sequelize = new Sequelize('railway', 'root', 'ETwOJTZLmVnZGMSBqGZpjcCAWcDzAUCc', {
+  host: 'interchange.proxy.rlwy.net',
   dialect: 'mysql',
-  port: 3306,
+  port: 20274,
   logging: false,
 });
 
